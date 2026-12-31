@@ -1,0 +1,29 @@
+FinFlow Attribution License
+Version 1.0, 31 December 2026
+
+Copyright (c) 2026 FinFlow contributors
+
+Permission is granted to any person obtaining a copy of this software and its
+associated documentation files (the "Software") to use, reproduce, modify,
+adapt, publish, distribute, sublicense, and/or sell copies of the Software,
+subject to the following conditions:
+
+1. Attribution is required whenever the Software, or a derivative work based
+   on it, is used or distributed. A clear credit to "FinFlow contributors"
+   and a link to the original FinFlow project must accompany the use. For
+   source or binary distributions, include this license and copyright notice.
+   For a user-facing application or other public use, display the credit and
+   link in an About, Credits, or equivalent attribution area. If that is not
+   reasonably possible, include the credit and link in accompanying
+   documentation or materials.
+
+2. Modified versions must identify that they have been changed and must not
+   imply that FinFlow contributors endorse the modifications or the use.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
